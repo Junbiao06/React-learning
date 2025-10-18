@@ -1,7 +1,15 @@
 import { NavBar, DatePicker } from 'antd-mobile'
+import classNames from 'classnames'
 import './index.scss'
+import { useState } from 'react'
 
 const Month = () => {
+  // 控制弹框的打开和关闭
+  const [dateVisible, setdateVisible] = useState(false)
+  const onConfirm = () => {
+    setdateVisible(false)
+  }
+
   return (
     <div className="monthlyBill">
       <NavBar className="nav" backArrow={false}>
@@ -10,11 +18,11 @@ const Month = () => {
       <div className="content">
         <div className="header">
           {/* 时间切换区域 */}
-          <div className="date">
+          <div className="date" onClick={() => setdateVisible(true)}>
             <span className="text">
               2023 | 3月账单
             </span>
-            <span className='arrow expand'></span>
+            <span className={classNames('arrow', { 'expand': dateVisible })}></span>
           </div>
           {/* 统计区域 */}
           <div className='twoLineOverview'>
@@ -36,8 +44,11 @@ const Month = () => {
             className="kaDate"
             title="记账日期"
             precision="month"
-            visible={false}
+            visible={dateVisible}
             max={new Date()}
+            onCancel={() => setdateVisible(false)}
+            onConfirm={onConfirm}
+            onClose={() => setdateVisible(false)}
           />
         </div>
       </div>
