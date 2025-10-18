@@ -2,13 +2,22 @@ import { NavBar, DatePicker } from 'antd-mobile'
 import classNames from 'classnames'
 import './index.scss'
 import { useState } from 'react'
+import dayjs from 'dayjs'
 
 const Month = () => {
   // 控制弹框的打开和关闭
   const [dateVisible, setdateVisible] = useState(false)
-  const onConfirm = () => {
+  const onConfirm = (date) => {
     setdateVisible(false)
+    // console.log(date);
+    const formatDate = dayjs(date).format('YYYY | MM')
+    setCurrentDate(formatDate)
   }
+
+  // 控制时间显示
+  const [currentDate, setCurrentDate] = useState(() => {
+    return dayjs(new Date()).format('YYYY | MM')
+  })
 
   return (
     <div className="monthlyBill">
@@ -20,7 +29,7 @@ const Month = () => {
           {/* 时间切换区域 */}
           <div className="date" onClick={() => setdateVisible(true)}>
             <span className="text">
-              2023 | 3月账单
+              {currentDate}月账单
             </span>
             <span className={classNames('arrow', { 'expand': dateVisible })}></span>
           </div>
