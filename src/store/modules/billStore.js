@@ -10,7 +10,7 @@ const billStore = createSlice({
   },
   reducers: {
     // 同步修改方法
-    setbillList(state, action) {
+    setBillList(state, action) {
       state.billList = action.payload
       // console.log('看看action里面有什么', action);
     }
@@ -18,14 +18,14 @@ const billStore = createSlice({
 })
 
 // 解构actionCreator，给异步用
-const { setbillList } = billStore.actions
+const { setBillList } = billStore.actions
 
 // 编写异步请求，触发同步reducer
 const fetchBillList = () => {
   return async (dispatch) => {
     const res = await axios.get("http://localhost:8888/ka")
     // console.log('获得json-server的模拟数据, 异步请求得到的数据: ', res);
-    dispatch(setbillList(res.data)) // res.data赋值给setbillList的payload
+    dispatch(setBillList(res.data)) // res.data赋值给setbillList的payload
   }
 }
 export { fetchBillList }

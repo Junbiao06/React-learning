@@ -36,7 +36,7 @@ const Layout = () => {
 
   const navigate = useNavigate()
   const switchRoute = path => {
-    console.log(path)
+    // console.log(path)
     navigate(path)
   }
 
