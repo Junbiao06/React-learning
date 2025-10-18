@@ -12,7 +12,11 @@ const router = createBrowserRouter([
     element: <Layout />,
     children: [
       {
-        index: 'true',
+        index: true,
+        element: <Month />
+      },
+      {
+        path: 'month',
         element: <Month />
       },
       {
