@@ -3,6 +3,7 @@ import './index.scss'
 import { useMemo, useState } from 'react'
 import dayjs from 'dayjs'
 import { billTypeToName } from "@/constants/index"
+import Icon from '@/components/Icon'
 
 const DailyBill = ({ data, billList, onCalculate }) => {
   const dailyResult = useMemo(() => onCalculate(billList), [billList])
@@ -35,6 +36,7 @@ const DailyBill = ({ data, billList, onCalculate }) => {
         {billList.map(item => {
           return (
             <div className="bill" key={item.id}>
+              <Icon type={item.useFor} />
               <div className="detail">
                 <div className="billType">{billTypeToName[item.useFor]}</div>
               </div>
