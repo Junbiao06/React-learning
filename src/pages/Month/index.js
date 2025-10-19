@@ -93,13 +93,13 @@ const Month = () => {
             onConfirm={onConfirm}
             onClose={() => setdateVisible(false)}
           />
-          {/* 单日列表 */}
-          {
-            dailyGroup.keys.map(key => {
-              return <DailyBill key={key} data={key} billList={dailyGroup.data[key]} onCalculate={calculateResult} />
-            })
-          }
         </div>
+        {/* 单日列表 */}
+        {
+          dailyGroup.keys.map(key => {
+            return <DailyBill key={key} data={key} billList={dailyGroup.data[key]} onCalculate={calculateResult} />
+          })
+        }
       </div>
     </div >
   )

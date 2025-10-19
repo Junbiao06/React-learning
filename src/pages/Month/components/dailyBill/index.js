@@ -2,6 +2,7 @@ import classNames from 'classnames'
 import './index.scss'
 import { useMemo } from 'react'
 import dayjs from 'dayjs'
+import { billTypeToName } from "@/constants/index"
 
 const DailyBill = ({ data, billList, onCalculate }) => {
   const dailyResult = useMemo(() => onCalculate(billList), [billList])
@@ -9,7 +10,7 @@ const DailyBill = ({ data, billList, onCalculate }) => {
     <div className={classNames('dailyBill')}>
       <div className="header">
         <div className="dateIcon">
-          <span className="date">{dayjs(data).format('MM-DD')}</span>
+          <span className="date">{dayjs(data).format('MM月DD日')}</span>
           <span className={classNames('arrow')}></span>
         </div>
         <div className="oneLineOverview">
@@ -26,6 +27,21 @@ const DailyBill = ({ data, billList, onCalculate }) => {
             <span className="type">结余</span>
           </div>
         </div>
+      </div>
+      {/* 单日列表 */}
+      <div className="billList">
+        {billList.map(item => {
+          return (
+            <div className="bill" key={item.id}>
+              <div className="detail">
+                <div className="billType">{billTypeToName[item.useFor]}</div>
+              </div>
+              <div className={classNames('money', item.type)}>
+                {item.money.toFixed(2)}
+              </div>
+            </div>
+          )
+        })}
       </div>
     </div>
   )
