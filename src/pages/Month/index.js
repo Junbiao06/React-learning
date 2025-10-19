@@ -1,10 +1,10 @@
 import { NavBar, DatePicker } from 'antd-mobile'
 import classNames from 'classnames'
 import './index.scss'
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import dayjs from 'dayjs'
 import { useSelector } from 'react-redux'
-import _ from 'lodash'
+import _, { now } from 'lodash'
 
 const Month = () => {
   // 按月做数据分组
@@ -24,6 +24,11 @@ const Month = () => {
     const total = pay + income
     return { pay, income, total }
   }, [currentMonthList]);
+
+  useEffect(() => {
+    const nowDate = dayjs().format('YYYY-MM')
+    monthGroup[nowDate] && setMonthList(monthGroup[nowDate])
+  }, [monthGroup])
 
   const onConfirm = (date) => {
     setdateVisible(false)
