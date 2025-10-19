@@ -22,10 +22,10 @@
     padding: 0 10px;
     overflow-y: scroll;
     -ms-overflow-style: none;
-    /* Internet Explorer 10+ */
+    /* IE10+ */
     scrollbar-width: none;
-
     /* Firefox */
+
     &::-webkit-scrollbar {
       display: none;
       /* Safari and Chrome */
@@ -33,7 +33,7 @@
 
     >.header {
       height: 135px;
-      padding: 20px 20px 0px 18.5px;
+      padding: 20px 20px 0 18.5px;
       margin-bottom: 10px;
       background-image: url(./image/nav.jpg);
       border-radius: 5%;
@@ -56,10 +56,10 @@
           transform: rotate(225deg);
           transform-origin: center;
           transition: all 0.3s;
-        }
 
-        .arrow.expand {
-          transform: translate(0, 2px) rotate(45deg);
+          &.expand {
+            transform: translate(0, 2px) rotate(45deg);
+          }
         }
       }
     }

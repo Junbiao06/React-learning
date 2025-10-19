@@ -4,7 +4,9 @@ import './index.scss'
 import { useEffect, useMemo, useState } from 'react'
 import dayjs from 'dayjs'
 import { useSelector } from 'react-redux'
-import _, { now } from 'lodash'
+import _ from 'lodash'
+import DailyBill from './components/dailyBill'
+import { data } from 'react-router-dom'
 
 const Month = () => {
   // 按月做数据分组
@@ -17,17 +19,25 @@ const Month = () => {
   // 控制弹框的打开和关闭
   const [dateVisible, setdateVisible] = useState(false)
 
-  const [currentMonthList, setMonthList] = useState([])
-  const monthResult = useMemo(() => {
-    const pay = currentMonthList.filter(item => item.type === 'pay').reduce((accumulator, currentValue) => accumulator + currentValue.money, 0)
-    const income = currentMonthList.filter(item => item.type === 'income').reduce((accumulator, currentValue) => accumulator + currentValue.money, 0)
-    const total = pay + income
+  function calculateResult(billList) {
+    const pay = billList.filter(item => item.type === 'pay').reduce((accumulator, currentValue) => accumulator + currentValue.money, 0)
+    const income = billList.filter(item => item.type === 'income').reduce((accumulator, currentValue) => accumulator + currentValue.money, 0)
+    const total = income - pay
     return { pay, income, total }
-  }, [currentMonthList]);
+  }
+
+  const [currentMonthList, setMonthList] = useState([])
+  const monthResult = useMemo(() => calculateResult(currentMonthList), [currentMonthList])
+
+  const dailyGroup = useMemo(() => {
+    const data = _.groupBy(currentMonthList, item => dayjs(item.date).format('YYYY-MM-DD'))
+    const keys = Object.keys(data)
+    return { data, keys }
+  }, [currentMonthList])
 
   useEffect(() => {
     const nowDate = dayjs().format('YYYY-MM')
-    monthGroup[nowDate] && setMonthList(monthGroup[nowDate])
+    setMonthList(monthGroup[nowDate] || [])
   }, [monthGroup])
 
   const onConfirm = (date) => {
@@ -35,7 +45,7 @@ const Month = () => {
     // console.log(date);
     const formatDate = dayjs(date).format('YYYY-MM')
     setCurrentDate(formatDate)
-    setMonthList(monthGroup[formatDate])
+    setMonthList(monthGroup[formatDate] || [])
   }
 
   // 控制时间显示
@@ -83,6 +93,12 @@ const Month = () => {
             onConfirm={onConfirm}
             onClose={() => setdateVisible(false)}
           />
+          {/* 单日列表 */}
+          {
+            dailyGroup.keys.map(key => {
+              return <DailyBill key={key} data={key} billList={dailyGroup.data[key]} onCalculate={calculateResult} />
+            })
+          }
         </div>
       </div>
     </div >
