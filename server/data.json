@@ -195,6 +195,202 @@
       "date": "2025-10-13T11:14:56.036Z",
       "useFor": "drinks",
       "id": 21
+    },
+    {
+      "id": "67484977-8d38-4a9a-84a7-d37705be5782",
+      "type": "pay",
+      "money": -70,
+      "date": "2025-10-19T08:22:11.851Z",
+      "useFor": "dessert"
+    },
+    {
+      "id": "03266f0a-95b2-4f73-b3cd-94fbec19bbdd",
+      "type": "pay",
+      "money": -70,
+      "date": "2025-10-19T08:22:15.788Z",
+      "useFor": "dessert"
+    },
+    {
+      "id": "fc4b0313-33d9-4ae7-a8ac-4a107361305e",
+      "type": "pay",
+      "money": -70,
+      "date": "2025-10-19T08:22:16.006Z",
+      "useFor": "dessert"
+    },
+    {
+      "id": "345bdd91-bfe8-48e4-9ef0-fd13470cc3e4",
+      "type": "pay",
+      "money": -70,
+      "date": "2025-10-19T08:22:16.178Z",
+      "useFor": "dessert"
+    },
+    {
+      "id": "d791fbd5-79a4-4299-b60d-c71d0a19a9bb",
+      "type": "pay",
+      "money": -70,
+      "date": "2025-10-19T08:22:16.374Z",
+      "useFor": "dessert"
+    },
+    {
+      "id": "55ac3121-7085-4b23-8c57-dcef63c861ad",
+      "type": "pay",
+      "money": 0,
+      "date": "2025-10-19T08:22:29.529Z",
+      "useFor": ""
+    },
+    {
+      "id": "3d7974ce-7538-44fa-b592-ee080451ad76",
+      "type": "pay",
+      "money": -50,
+      "date": "2025-10-19T08:22:43.029Z",
+      "useFor": "drinks"
+    },
+    {
+      "id": "a375e066-52ac-431a-804e-38f76ce319a7",
+      "type": "pay",
+      "money": -50,
+      "date": "2025-10-19T08:22:44.851Z",
+      "useFor": "drinks"
+    },
+    {
+      "id": "7f9e095d-96ff-4f97-8061-c1cfbe6f7f67",
+      "type": "pay",
+      "money": -50,
+      "date": "2025-10-19T08:22:46.951Z",
+      "useFor": "dessert"
+    },
+    {
+      "id": "a2ef5a43-e847-4a76-ac07-bc87ce62615e",
+      "type": "pay",
+      "money": -50,
+      "date": "2025-10-19T08:22:47.327Z",
+      "useFor": "dessert"
+    },
+    {
+      "id": "09e0fa25-b90e-4175-a5c4-7f26fecebb7b",
+      "type": "pay",
+      "money": -50,
+      "date": "2025-10-19T08:22:47.686Z",
+      "useFor": "dessert"
+    },
+    {
+      "id": "f1b5978d-d832-4fab-ba05-79cc505f61f2",
+      "type": "pay",
+      "money": -50,
+      "date": "2025-10-19T08:23:02.177Z",
+      "useFor": "dessert"
+    },
+    {
+      "id": "7b4b2b69-4b94-4247-901d-7311210d19c4",
+      "type": "pay",
+      "money": -50,
+      "date": "2025-10-19T08:23:02.394Z",
+      "useFor": "dessert"
+    },
+    {
+      "id": "e7936066-ce2b-42c5-b410-bf72e839f087",
+      "type": "pay",
+      "money": -50,
+      "date": "2025-10-19T08:23:02.566Z",
+      "useFor": "dessert"
+    },
+    {
+      "id": "0098b8ae-dbbf-49ed-8817-fa4ebe7bd00d",
+      "type": "pay",
+      "money": -50,
+      "date": "2025-10-19T08:23:02.739Z",
+      "useFor": "dessert"
+    },
+    {
+      "id": "75ba3e8d-8c20-4c54-9d9c-e5512cf884aa",
+      "type": "pay",
+      "money": -10,
+      "date": "2025-10-19T08:27:20.936Z",
+      "useFor": "drinks"
+    },
+    {
+      "id": "93f4a02f-c197-4a7f-9d73-418c2f66f268",
+      "type": "pay",
+      "money": -10,
+      "date": "2025-10-19T08:27:25.510Z",
+      "useFor": "drinks"
+    },
+    {
+      "id": "8ef6b766-b7ec-4d15-a2d0-193903b589e9",
+      "type": "income",
+      "money": 20000,
+      "date": "2025-10-19T08:27:52.893Z",
+      "useFor": "salary"
+    },
+    {
+      "id": "43801424-4d0d-48dd-8d2a-ca5e2cf36feb",
+      "type": "income",
+      "money": 200,
+      "date": "2025-10-19T08:37:23.760Z",
+      "useFor": "bonus"
+    },
+    {
+      "id": "318fa300-8026-49dc-a7aa-f76a55e08d5b",
+      "type": "income",
+      "money": 200,
+      "date": "2025-10-19T08:37:55.633Z",
+      "useFor": "bonus"
+    },
+    {
+      "id": "9f8fe119-f1cc-43bf-984e-e22699e3b416",
+      "type": "income",
+      "money": 200,
+      "date": "2025-10-19T08:38:21.096Z",
+      "useFor": "bonus"
+    },
+    {
+      "id": "5866208a-b625-4142-854d-89fc62b9f942",
+      "type": "income",
+      "money": 200,
+      "date": "2025-10-19T08:39:38.505Z",
+      "useFor": "salary"
+    },
+    {
+      "id": "38b05954-f311-4fcc-b191-3ff9221995ad",
+      "type": "pay",
+      "money": -70,
+      "date": "2025-08-17T16:00:00.000Z",
+      "useFor": "dessert"
+    },
+    {
+      "id": "ef6a5ec8-5b82-4e6e-8496-e8b612d9ed0c",
+      "type": "pay",
+      "money": -600,
+      "date": "2025-08-18T16:00:00.000Z",
+      "useFor": "longdistance"
+    },
+    {
+      "id": "a4bc6d6c-3a63-4b2a-8f43-4d8e89b27c65",
+      "type": "pay",
+      "money": -600,
+      "date": "2025-08-19T16:00:00.000Z",
+      "useFor": "longdistance"
+    },
+    {
+      "id": "319548a8-8930-4ec0-8b6e-ccf68643df2b",
+      "type": "pay",
+      "money": -11,
+      "date": "2025-10-15T16:00:00.000Z",
+      "useFor": "dessert"
+    },
+    {
+      "id": "334f198c-b8fd-481d-ad96-95a73e85fccc",
+      "type": "pay",
+      "money": -30,
+      "date": "2025-07-31T16:00:00.000Z",
+      "useFor": "food"
+    },
+    {
+      "id": "0cba5fe1-8232-4877-930a-0e13884d3c90",
+      "type": "pay",
+      "money": -5,
+      "date": "2024-06-16T16:00:00.000Z",
+      "useFor": "audio"
     }
   ]
 }

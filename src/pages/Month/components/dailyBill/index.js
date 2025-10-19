@@ -5,6 +5,7 @@ import dayjs from 'dayjs'
 import { billTypeToName } from "@/constants/index"
 import Icon from '@/components/Icon'
 
+
 const DailyBill = ({ data, billList, onCalculate }) => {
   const dailyResult = useMemo(() => onCalculate(billList), [billList])
 

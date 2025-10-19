@@ -2,7 +2,7 @@ import { TabBar } from "antd-mobile"
 import { useEffect } from "react"
 import { Outlet, useNavigate } from "react-router-dom"
 import { useDispatch } from 'react-redux'
-import { fetchBillList } from "@/store/modules/billStore"
+import { getBillList } from "@/store/modules/billStore"
 import './index.scss'
 import {
   BillOutline,
@@ -31,7 +31,7 @@ const tabs = [
 const Layout = () => {
   const dispatch = useDispatch()
   useEffect(() => {
-    dispatch(fetchBillList())
+    dispatch(getBillList())
   }, [dispatch])
 
   const navigate = useNavigate()

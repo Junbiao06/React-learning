@@ -6,7 +6,6 @@ import dayjs from 'dayjs'
 import { useSelector } from 'react-redux'
 import _ from 'lodash'
 import DailyBill from './components/dailyBill'
-import { data } from 'react-router-dom'
 
 const Month = () => {
   // 按月做数据分组
@@ -22,7 +21,7 @@ const Month = () => {
   function calculateResult(billList) {
     const pay = billList.filter(item => item.type === 'pay').reduce((accumulator, currentValue) => accumulator + currentValue.money, 0)
     const income = billList.filter(item => item.type === 'income').reduce((accumulator, currentValue) => accumulator + currentValue.money, 0)
-    const total = income - pay
+    const total = income + pay
     return { pay, income, total }
   }
 
